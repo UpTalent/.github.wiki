@@ -29,4 +29,4 @@
 ![изображение](https://user-images.githubusercontent.com/67318964/224688139-29e09a68-7c16-4fe8-8b3a-d2b9414582ff.png)
 
 ## Bug report:
-* Jira: 
+* Jira:
