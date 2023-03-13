@@ -1,18 +1,18 @@
 # Test plan:
 * Google docks: [https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing](https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing)
 
-# Check list
+# Check list:
 * Exel : [https://docs.google.com/spreadsheets/d/16vFPeaC_OkVj4t_Q3ih27Rd7kK0WG9vue3TQmm3Oksw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/16vFPeaC_OkVj4t_Q3ih27Rd7kK0WG9vue3TQmm3Oksw/edit?usp=sharing)
 
 # Test cases: 
 * Exel: [https://docs.google.com/spreadsheets/d/1oLR5O3Jr-sPw3Q4ZbR5e6Btv7L7YcaILegoZzmz7Aao/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1oLR5O3Jr-sPw3Q4ZbR5e6Btv7L7YcaILegoZzmz7Aao/edit?usp=sharing)
 
-# User story and task
+# User story and task:
 * Jira:[https://uptalent.atlassian.net/jira/software/projects/UP/boards/1](https://uptalent.atlassian.net/jira/software/projects/UP/boards/1)
 
-# Use case 
+# Use case:
 * Excel:[https://docs.google.com/spreadsheets/d/13uQIHzATJKX98ugVoD-h5jIXFcpfDyIULZJ8LcrLSHQ/edit#gid=0](https://docs.google.com/spreadsheets/d/13uQIHzATJKX98ugVoD-h5jIXFcpfDyIULZJ8LcrLSHQ/edit#gid=0)
 
-# Diagram (use case diagram)
+# Diagram (use case diagram):
 * Google drive: [https://drive.google.com/file/d/1jHRbVxWQM6sXXl1ns28VoJAgnDK6nCQ9/view](https://drive.google.com/file/d/1jHRbVxWQM6sXXl1ns28VoJAgnDK6nCQ9/view)
 ![изображение](https://user-images.githubusercontent.com/67318964/224688139-29e09a68-7c16-4fe8-8b3a-d2b9414582ff.png)
