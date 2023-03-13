@@ -33,7 +33,7 @@
 
 # Definition of Done:
 ## Test progress report:
-### * For first stage:
+### 1. For first stage:
 * Google doc:
 
 ## Test summary report:
