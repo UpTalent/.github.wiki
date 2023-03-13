@@ -1,3 +1,12 @@
+# Test plan:
+* Google docks: [https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing](https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing)
+
+# Check list
+* 
+
+# Test cases: 
+* 
+
 # User story and task
 * Jira:[https://uptalent.atlassian.net/jira/software/projects/UP/boards/1](https://uptalent.atlassian.net/jira/software/projects/UP/boards/1)
 
