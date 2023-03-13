@@ -3,5 +3,4 @@
 * [BackEnd part](https://github.com/Team-Alexander/helloworld/wiki/BackEnd)
 * [FrontEnd part](https://github.com/Team-Alexander/helloworld/wiki/FrontEnd)
 * [QA part](https://github.com/Team-Alexander/helloworld/wiki/QA)
-## * [Definition of Done](Definition of Done)
 * [Branching-Strategy](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy)
