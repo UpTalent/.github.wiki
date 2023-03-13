@@ -2,10 +2,10 @@
 * Google docks: [https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing](https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing)
 
 # Check list
-* 
+* Exel : [https://docs.google.com/spreadsheets/d/16vFPeaC_OkVj4t_Q3ih27Rd7kK0WG9vue3TQmm3Oksw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/16vFPeaC_OkVj4t_Q3ih27Rd7kK0WG9vue3TQmm3Oksw/edit?usp=sharing)
 
 # Test cases: 
-* 
+* Exel: [https://docs.google.com/spreadsheets/d/1oLR5O3Jr-sPw3Q4ZbR5e6Btv7L7YcaILegoZzmz7Aao/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1oLR5O3Jr-sPw3Q4ZbR5e6Btv7L7YcaILegoZzmz7Aao/edit?usp=sharing)
 
 # User story and task
 * Jira:[https://uptalent.atlassian.net/jira/software/projects/UP/boards/1](https://uptalent.atlassian.net/jira/software/projects/UP/boards/1)
