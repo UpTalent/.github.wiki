@@ -5,5 +5,5 @@
 * [QA part](https://github.com/Team-Alexander/helloworld/wiki/QA)
     * [Tools](https://github.com/Team-Alexander/helloworld/wiki/QA#tools)
     * [Documentation](https://github.com/Team-Alexander/helloworld/wiki/QA#documentation)
-    * 
+    * [Definition-of-done](https://github.com/Team-Alexander/helloworld/wiki/QA#definition-of-done)
 * [Branching-Strategy](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy)
