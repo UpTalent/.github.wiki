@@ -1,1 +1,2 @@
-# Info about current tasks,user stories ,maybe something about test automation strategy,tools,useful link and Jira
+# User story and task
+Jira:[https://uptalent.atlassian.net/jira/software/projects/UP/boards/1](https://uptalent.atlassian.net/jira/software/projects/UP/boards/1)
