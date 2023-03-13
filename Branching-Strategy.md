@@ -1,7 +1,7 @@
 # Chosen strategy - Git Flow
 
-### Branches:
+## Branches:
 
-### Working process:
+## Working process:
 
 # Useful links:
