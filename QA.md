@@ -1,9 +1,9 @@
 # Tools:
-1. Jira/Confluence
-2. Postman
-3. Mira
-4.Stoplight
-5.
+* Jira/Confluence
+* Postman
+* Mira
+* Stoplight
+* 
 
 # Test plan:
 * Google docks: [https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing](https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing)
