@@ -32,3 +32,8 @@
 * Jira:
 
 # Definition of Done:
+## Test progress report:
+### * For first stage:
+
+## Test summary report:
+### Google doc:
