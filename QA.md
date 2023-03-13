@@ -3,7 +3,7 @@
 * Postman
 * Mira
 * Stoplight
-* 
+* IntelliJ IDEA
 
 # Test plan:
 * Google docks: [https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing](https://docs.google.com/document/d/1pogMAYni7sO_1ojy3oUNTAbX2yA8RQS9bwHQnrty9_c/edit?usp=sharing)
