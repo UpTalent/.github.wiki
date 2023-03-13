@@ -1,7 +1,9 @@
 # Tools:
+### For documentation
 * Jira/Confluence
-* Postman
 * Mira
+### For testing
+* Postman
 * Stoplight
 * IntelliJ IDEA
 
