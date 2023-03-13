@@ -36,4 +36,4 @@
 * For first stage:
 
 ## Test summary report:
-### Google doc:
+* Google doc:
