@@ -1,4 +1,4 @@
-# Chosen strategy - Git Flow
+# Chosen strategy - 
 
   Branches:
 
