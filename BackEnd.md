@@ -12,7 +12,7 @@
 # Database
 ## Database Diagram
 
-![image](https://user-images.githubusercontent.com/97397508/225001298-212811e5-3e09-447f-a0c5-da1d640b2dba.png)
+![image](https://user-images.githubusercontent.com/97397508/225002819-e45c5e82-4b8a-4d1f-a938-8e634e122c2b.png)
 
 ## Tables General Description
 ### Entities tables
@@ -20,6 +20,3 @@
 talent - List of registered users
 
 location - The **talent** place of residence
-
-#Definition of done
-Coming soon....
