@@ -10,6 +10,7 @@
 * [Java JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 * [PostgreSQL 15.2](https://www.postgresql.org)
 * [Postman v10.11.1](https://www.postman.com/downloads/)
+* [Apache Maven](https://maven.apache.org/download.cgi)
 
 
 # Database
