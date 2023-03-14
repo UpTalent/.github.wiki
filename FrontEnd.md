@@ -13,6 +13,10 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
 ```
 3. We use Prettier to automatically format the code
 ```
+{
+  "singleQuote": true,
+  "semi": false
+}
 ```
 
 # Related links:
