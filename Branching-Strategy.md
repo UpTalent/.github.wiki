@@ -12,17 +12,17 @@ Only the release should merge into the main branch!!!
 
 - **Option 2**
 
-  - Create new feature branch from develop branch using: git checkout -b issue_4_feature_name
+  - Create new feature branch from develop branch using: `git checkout -b issue_4_feature_name`
 
 #### Step 2
 
-- 💅🏼 Add new files and make commits to your feature branch using: git add ., git commit -m "commit message"
+- 💅🏼 Add new files and make commits to your feature branch using: `git add .`, `git commit -m "commit message"`
 
 #### Step 3
-- 🐇 Push your feature branch to remote origin using: git push issue_4_feature_name
+- 🐇 Push your feature branch to remote origin using: `git push issue_4_feature_name`
 
 #### Step 4
-- If remote develop is ahead of your local branch download new commits using: git pull
+- If remote develop is ahead of your local branch download new commits using: `git pull`
 
 #### Step 5
 - 🔃 Create a new pull request and asign at least 2 people to check your changes in order to merge it
