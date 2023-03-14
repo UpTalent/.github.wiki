@@ -4,10 +4,10 @@
 * [ER diagram of DB](https://lucid.app/lucidchart/4b38c6aa-4d59-4243-8760-6ddaf155d798/edit?viewport_loc=298%2C126%2C1707%2C779%2C0_0&invitationId=inv_0517f83c-d815-4acf-9950-e74bfa8214d7)
 
 # Tools And Technologies
-* Spring Fraemwork 6.0
-* Spring boot 3
+* [Spring Fraemwork 6.0](https://spring.io/projects/spring-framework#overview)
+* [Spring boot 3](https://spring.io/projects/spring-boot)
 * [Java JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
-* MySQL 8.0.32
+* [MySQL 8.0.32](https://dev.mysql.com/downloads/mysql/)
 
 # Database
 ## Database Diagram
