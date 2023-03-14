@@ -1,5 +1,5 @@
 # Useful materials and info
-
+[Miro board](https://miro.com/app/board/uXjVPkeHtEM=/)
 # Definition of Done
 
 # Database
