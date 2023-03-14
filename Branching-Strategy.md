@@ -8,7 +8,7 @@ Only the release should merge into the main branch!!!
 
 - **Option 1**
 
-  - 👯 Clone this repo to your local machine using `git clone`
+  - 👯 Clone front-end or back-end repo to your local machine using `git clone`
 
 - **Option 2**
 
