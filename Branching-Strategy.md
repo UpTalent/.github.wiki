@@ -24,5 +24,5 @@ Only the release should merge into the main branch!!!
 
 ## Useful links about branch:
 ![Github flow](<https://wac-cdn.atlassian.com/dam/jcr:b5259cce-6245-49f2-b89b-9871f9ee3fa4/03%20(2).svg?cdnVersion=1312>)
-
+[Git workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
