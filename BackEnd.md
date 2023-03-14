@@ -17,7 +17,7 @@
 # Database
 ## Database Diagram
 
-![image](https://user-images.githubusercontent.com/97397508/225002819-e45c5e82-4b8a-4d1f-a938-8e634e122c2b.png)
+![image](https://user-images.githubusercontent.com/97397508/225021546-74e9ee57-20bd-4117-9c6b-bb88c6387f8a.png)
 
 ## Tables General Description
 ### Entities tables
