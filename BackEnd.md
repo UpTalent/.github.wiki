@@ -4,6 +4,9 @@
 
 # Database
 ## Database Diagram
+
+![image](https://user-images.githubusercontent.com/97397508/225000453-d9ffc0c1-2729-4c25-8857-c922520f4847.png)
+
 ## Tables General Description
 Entities tables:
 
