@@ -8,9 +8,9 @@
 * [Spring Fraemwork 6.0](https://spring.io/projects/spring-framework#overview)
 * [Spring boot 3](https://spring.io/projects/spring-boot)
 * [Java JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
-* [MySQL 8.0.32](https://dev.mysql.com/downloads/mysql/)
 * [PostgreSQL 15.2](https://www.postgresql.org)
 * [Postman v10.11.1](https://www.postman.com/downloads/)
+
 
 # Database
 ## Database Diagram
