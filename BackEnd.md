@@ -13,7 +13,7 @@
 * [Apache Maven](https://maven.apache.org/download.cgi)
 
 # Code styling
-
+1. Using [Java Code Conventions](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
 # Database
 ## Database Diagram
 
