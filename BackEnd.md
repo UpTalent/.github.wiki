@@ -6,7 +6,7 @@
 # Database
 ## Database Diagram
 
-![image](https://user-images.githubusercontent.com/97397508/225000453-d9ffc0c1-2729-4c25-8857-c922520f4847.png)
+![image](https://user-images.githubusercontent.com/97397508/225001298-212811e5-3e09-447f-a0c5-da1d640b2dba.png)
 
 ## Tables General Description
 Entities tables:
