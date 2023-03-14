@@ -11,6 +11,9 @@
 ```javascript
 const Component = ({prop1, props2, prop3, ...props}) => {...};
 ```
+3. We use Prettier to automatically format the code
+```
+```
 
 # Related links:
 * [Design](https://www.figma.com/file/XOIDAKeJY6P6Rr4JUTPr2D/UpTalent?node-id=0%3A1&t=Nt2XW9iIFyH9UCaN-0)
