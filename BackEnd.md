@@ -2,6 +2,7 @@
 * [Miro board](https://miro.com/app/board/uXjVPkeHtEM=/)
 * [Spotlight](https://asya.stoplight.io/docs/uptalent/aqt2u5p0t29ln-up-talent-api)
 * [ER diagram of DB](https://lucid.app/lucidchart/4b38c6aa-4d59-4243-8760-6ddaf155d798/edit?viewport_loc=298%2C126%2C1707%2C779%2C0_0&invitationId=inv_0517f83c-d815-4acf-9950-e74bfa8214d7)
+*[Maven Central](https://mvnrepository.com)
 
 # Tools And Technologies
 * [Spring Fraemwork 6.0](https://spring.io/projects/spring-framework#overview)
