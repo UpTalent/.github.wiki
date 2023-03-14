@@ -1,4 +1,5 @@
-# Chosen strategy - We have **main** and **dev** branches.  
+# Chosen strategy - 
+We have **main** and **dev** branches.  
 All **feature** branches must be merged into dev branch!!!
 Only the release should merge into the main branch!!!
 
