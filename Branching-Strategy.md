@@ -22,7 +22,7 @@ Only the release should merge into the main branch!!!
 - 🐇 Push your feature branch to remote origin using: git push issue_4_feature_name
 
 #### Step 4
--If remote develop is ahead of your local branch download new commits using: git pull
+- If remote develop is ahead of your local branch download new commits using: git pull
 
 #### Step 5
 - 🔃 Create a new pull request and asign at least 2 people to check your changes in order to merge it
