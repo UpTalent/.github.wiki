@@ -6,7 +6,7 @@
 # Tools And Technologies
 * Spring Fraemwork 6.0
 * Spring boot 3
-* Java JDK 17
+* [Java JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 * MySQL 8.0.32
 
 # Database
