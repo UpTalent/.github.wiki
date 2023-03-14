@@ -19,7 +19,7 @@
 * Exel: [https://docs.google.com/spreadsheets/d/1oLR5O3Jr-sPw3Q4ZbR5e6Btv7L7YcaILegoZzmz7Aao/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1oLR5O3Jr-sPw3Q4ZbR5e6Btv7L7YcaILegoZzmz7Aao/edit?usp=sharing)
 
 ## User story and task:
-* Jira:[https://uptalent.atlassian.net/jira/software/projects/UP/boards/1](https://uptalent.atlassian.net/jira/software/projects/UP/boards/1)
+* Jira:[https://uptalent.atlassian.net/jira/software/projects/U0/boards/3/backlog](https://uptalent.atlassian.net/jira/software/projects/U0/boards/3/backlog)
 
 ## Use case:
 * Excel:[https://docs.google.com/spreadsheets/d/13uQIHzATJKX98ugVoD-h5jIXFcpfDyIULZJ8LcrLSHQ/edit#gid=0](https://docs.google.com/spreadsheets/d/13uQIHzATJKX98ugVoD-h5jIXFcpfDyIULZJ8LcrLSHQ/edit#gid=0)
