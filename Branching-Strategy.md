@@ -8,11 +8,11 @@ Only the release should merge into the main branch!!!
 
 - **Option 1**
 
-  - 👯 Clone this repo to your local machine using `https://github.com/ita-social-projects/horondi_client_fe.git`
+  - 👯 Clone this repo to your local machine using `git clone`
 
 - **Option 2**
 
-  - create new branch from development branch
+  - create new branch from dev branch
 
 #### Step 2
 
