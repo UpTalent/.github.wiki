@@ -1,5 +1,6 @@
 # Useful materials and info
-[Miro board](https://miro.com/app/board/uXjVPkeHtEM=/)
+* [Miro board](https://miro.com/app/board/uXjVPkeHtEM=/)
+* [Spotlight](https://asya.stoplight.io/docs/uptalent/aqt2u5p0t29ln-up-talent-api)
 # Definition of Done
 
 # Database
