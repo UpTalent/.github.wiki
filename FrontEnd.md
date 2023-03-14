@@ -22,3 +22,4 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
 # Related links:
 * [Design](https://www.figma.com/file/XOIDAKeJY6P6Rr4JUTPr2D/UpTalent?node-id=0%3A1&t=Nt2XW9iIFyH9UCaN-0)
 * [Miro board](https://miro.com/app/board/uXjVPkeHtEM=/)
+* [API](https://asya.stoplight.io/docs/uptalent/branches/main/aqt2u5p0t29ln-up-talent-api)
