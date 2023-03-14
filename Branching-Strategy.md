@@ -1,7 +1,27 @@
-# Chosen strategy - 
+# Chosen strategy - We have **main** and **dev** branches.  
+All **feature** branches must be merged into dev branch!!!
+Only the release should merge into the main branch!!!
 
-  Branches:
+## Working process:
+#### Step 1
 
-  Working process:
+- **Option 1**
 
-# Useful links about branch:
+  - 👯 Clone this repo to your local machine using `https://github.com/ita-social-projects/horondi_client_fe.git`
+
+- **Option 2**
+
+  - create new branch from development branch
+
+#### Step 2
+
+- add some commits to your new branch
+
+#### Step 3
+
+- 🔃 Create a new pull request and asign at least 2 people to check your changes in order to merge it
+
+## Useful links about branch:
+![Github flow](<https://wac-cdn.atlassian.com/dam/jcr:b5259cce-6245-49f2-b89b-9871f9ee3fa4/03%20(2).svg?cdnVersion=1312>)
+
+
