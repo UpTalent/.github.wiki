@@ -9,3 +9,8 @@ In addition, content creators such as writers, artists, musicians, and educators
 The platform could also offer tools for creators to market and promote their content, such as analytics to track engagement and reach, and a built-in messaging system to communicate with subscribers.
 
 Overall, this app would provide a unique combination of professional networking and content monetization, catering to both the career-oriented and creative communities.
+
+### Useful materials and links
+* [Miro](https://miro.com/app/board/uXjVPkeHtEM=/)
+* [Jira](https://uptalent.atlassian.net/jira/software/projects/U0/boards/3)
+* [StopLight](https://asya.stoplight.io/docs/uptalent/branches/main/aqt2u5p0t29ln-up-talent-api)
