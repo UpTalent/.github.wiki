@@ -1,4 +1,4 @@
-* [Home](https://github.com/Team-Alexander/helloworld/wiki)
+* [Table of Contents](https://github.com/Team-Alexander/helloworld/wiki)
 * [About-Uptalent](https://github.com/Team-Alexander/helloworld/wiki/About-Uptalent)
     * [Some information about project,for what,etc?](https://github.com/Team-Alexander/helloworld/wiki/About-Uptalent#some-information-about-project-for-what-etc)
       * [Useful materials and links](https://github.com/Team-Alexander/helloworld/wiki/About-Uptalent#useful-materials-and-links)
