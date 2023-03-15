@@ -1,6 +1,7 @@
 * [Home page](https://github.com/Team-Alexander/helloworld/wiki)
 * [About-Uptalent](https://github.com/Team-Alexander/helloworld/wiki/About-Uptalent)
     * [Some information about project,for what,etc?](https://github.com/Team-Alexander/helloworld/wiki/About-Uptalent#some-information-about-project-for-what-etc)
+    * [Useful materials and links](https://github.com/Team-Alexander/helloworld/wiki/About-Uptalent#useful-materials-and-links)
 * [Branching-Strategy](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy)
     * [Chosen strategy - Git flow](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy#chosen-strategy---git-flow)
       * [Working-process](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy#working-process)
