@@ -28,9 +28,11 @@
 * Google drive: [https://drive.google.com/file/d/1jHRbVxWQM6sXXl1ns28VoJAgnDK6nCQ9/view](https://drive.google.com/file/d/1jHRbVxWQM6sXXl1ns28VoJAgnDK6nCQ9/view)
 
 * Sprint 1:
+
 ![изображение](https://user-images.githubusercontent.com/67318964/226121706-816a2a59-0fb3-4219-8333-88414302ceda.png)
 
 * Sprint 2:
+
 ![изображение](https://user-images.githubusercontent.com/67318964/226121555-e6af6a02-17c0-42a4-89f2-c5e43d651f02.png)
 
 ## Bug report:
