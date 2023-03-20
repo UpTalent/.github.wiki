@@ -32,7 +32,7 @@ Only the release should merge into the main branch!!!
 [Git workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
 ## Commit styling
-####Pattern: `<type>[(scope)][!]: <description>`
+#### Pattern: `<type>[(scope)][!]: <description>`
 
 ## Branch names
 `<type>-Task №-short task name`
