@@ -58,4 +58,4 @@ Only the release should merge into the main branch!!!
 
 
 ## Branch names
-`<type>-Task №-short task name`
+`<type>(feature/fix)-Task №-short task name`
