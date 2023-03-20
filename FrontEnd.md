@@ -18,7 +18,19 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
   "semi": false
 }
 ```
-
+4. Syntax
+ * Use soft tabs set to 2 spaces.
+ * Indent lines with tabs instead of spaces.
+ * Use single quotes.
+ * Use trailing commas wherever possible, including function parameters and calls.
+ * Print spaces between brackets in object literals.
+ * Exclude parentheses around a sole arrow function parameter.
+ * Using self-closing tag for JSX-elements with no children.
+ * Don't use semicolons.
+ * Set off operators with spaces.
+ * Use braces with all multi-line blocks.
+ * Place 1 space before the opening parenthesis in control statements (if, while etc.). 
+ * Place no space before the argument list in function calls and declarations.
 # Related links:
 * [Design](https://www.figma.com/file/XOIDAKeJY6P6Rr4JUTPr2D/UpTalent?node-id=0%3A1&t=Nt2XW9iIFyH9UCaN-0)
 * [Miro board](https://miro.com/app/board/uXjVPkeHtEM=/)
