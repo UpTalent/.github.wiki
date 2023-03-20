@@ -6,12 +6,12 @@
 
 
 # Code styling
-1. Using arrow functions for functional components;
-2. Props destructurization: 
+#### 1. Using arrow functions for functional components;
+#### 2. Props destructurization: 
 ```javascript
 const Component = ({prop1, props2, prop3, ...props}) => {...};
 ```
-3. We use Prettier to automatically format the code
+#### 3. We use Prettier to automatically format the code
 ```
 {
   "singleQuote": true,
@@ -29,7 +29,7 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
   "bracketSpacing": true
 }
 ```
-4. Syntax
+#### 4. Syntax
  * Use soft tabs set to 2 spaces.
  * Indent lines with tabs instead of spaces.
  * Use single quotes.
@@ -42,7 +42,7 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
  * Use braces with all multi-line blocks.
  * Place 1 space before the opening parenthesis in control statements (if, while etc.). 
  * Place no space before the argument list in function calls and declarations.
-5. Style
+#### 5. Style
   * Use CSS Module
 # Related links:
 * [Design](https://www.figma.com/file/XOIDAKeJY6P6Rr4JUTPr2D/UpTalent?node-id=0%3A1&t=Nt2XW9iIFyH9UCaN-0)
