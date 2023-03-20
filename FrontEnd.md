@@ -15,7 +15,18 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
 ```
 {
   "singleQuote": true,
-  "semi": false
+  "semi": true
+  "tabWidth": 2,
+  "useTabs": true,
+  "trailingComma": "all",
+  "jsxBracketSameLine": false,
+  "arrowParens": "avoid",
+  "jsxSelfClosing": true,
+  "spaceBeforeFunctionParen": false,
+  "spaceBeforeBlockStatements": true,
+  "spaceBeforeControlStatements": true,
+  "spaceInfixOps": true,
+  "bracketSpacing": true
 }
 ```
 4. Syntax
@@ -26,7 +37,7 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
  * Print spaces between brackets in object literals.
  * Exclude parentheses around a sole arrow function parameter.
  * Using self-closing tag for JSX-elements with no children.
- * Don't use semicolons.
+ * Use semicolons.
  * Set off operators with spaces.
  * Use braces with all multi-line blocks.
  * Place 1 space before the opening parenthesis in control statements (if, while etc.). 
