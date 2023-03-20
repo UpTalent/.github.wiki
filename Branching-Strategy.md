@@ -33,7 +33,7 @@ Only the release should merge into the main branch!!!
 
 ## Commit styling
 #### Pattern: `<type>[(scope)][!]: <description>`
-##### Type — Of the many types of commits, the main types are feat and fix. But there are also build, chore, docs and others.
+- ##### Type — Of the many types of commits, the main types are feat and fix. But there are also build, chore, docs and others.
 
 1. feat (Feature) — Use when new functionality gets added to the application.
 2. fix (Fix) — Use when changes made by a commit fix errors in already existing parts of the application without changing its functionality.
@@ -46,11 +46,11 @@ Only the release should merge into the main branch!!!
 9. style (Style) — Use for changes in the style of the code, without changing its structure (adding/deleting whitespace/newlines, etc.).
 10. test (Testing) — Use when changing the testing system like adding new tests or changing old ones.
 
-##### Scope (optional) — Scope describes the part of code or documentation that is affected by the changes made by this commit. For example: api, parser, etc. Indicated in parentheses. You can identify multiple scopes that can be separated by ,, / and \.
+ - ##### Scope (optional) — Scope describes the part of code or documentation that is affected by the changes made by this commit. For example: api, parser, etc. Indicated in parentheses. You can identify multiple scopes that can be separated by ,, / and \.
 
-##### Exclamation mark (optional) — The exclamation mark is used to emphasize the importance of the commit. 
+ - ##### Exclamation mark (optional) — The exclamation mark is used to emphasize the importance of the commit. 
 
-##### Description — This part includes a short description of the changes made. The description length is usually one brief sentence.
+ - ##### Description — This part includes a short description of the changes made. The description length is usually one brief sentence.
 
 ##### Examples
 `fix: /users api endpoint error fix`
