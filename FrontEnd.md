@@ -48,3 +48,8 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
 * [Design](https://www.figma.com/file/XOIDAKeJY6P6Rr4JUTPr2D/UpTalent?node-id=0%3A1&t=Nt2XW9iIFyH9UCaN-0)
 * [Miro board](https://miro.com/app/board/uXjVPkeHtEM=/)
 * [API](https://asya.stoplight.io/docs/uptalent/branches/main/aqt2u5p0t29ln-up-talent-api)
+
+# Project structure
+ - Every components has it's own folder with files `ComponentName.jsx`, `ComponentName.module.css`, `index.js` (with export)
+ - Optionally there is a `components` folder with all internal components
+ - take out work with ajax and data formatting into a separate class file and name it `/src/services/sw-service.js`
