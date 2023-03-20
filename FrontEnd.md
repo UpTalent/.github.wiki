@@ -42,6 +42,8 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
  * Use braces with all multi-line blocks.
  * Place 1 space before the opening parenthesis in control statements (if, while etc.). 
  * Place no space before the argument list in function calls and declarations.
+5. Style
+  * Use CSS Module
 # Related links:
 * [Design](https://www.figma.com/file/XOIDAKeJY6P6Rr4JUTPr2D/UpTalent?node-id=0%3A1&t=Nt2XW9iIFyH9UCaN-0)
 * [Miro board](https://miro.com/app/board/uXjVPkeHtEM=/)
