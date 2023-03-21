@@ -22,6 +22,7 @@
     * [Required libraries](https://github.com/Team-Alexander/helloworld/wiki/FrontEnd#required-libraries)
     * [Code styling](https://github.com/Team-Alexander/helloworld/wiki/FrontEnd#code-styling)
     * [Related links](https://github.com/Team-Alexander/helloworld/wiki/FrontEnd#related-links)
+    * [Project structure](https://github.com/Team-Alexander/.github/wiki/FrontEnd#project-structure)
 * [QA part](https://github.com/Team-Alexander/helloworld/wiki/QA)
     * [Tools](https://github.com/Team-Alexander/helloworld/wiki/QA#tools)
       * [For documentation](https://github.com/Team-Alexander/helloworld/wiki/QA#for-documentation)
