@@ -15,7 +15,7 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
 ```
 {
   "singleQuote": true,
-  "semi": true
+  "semi": true,
   "tabWidth": 2,
   "useTabs": true,
   "trailingComma": "all",
