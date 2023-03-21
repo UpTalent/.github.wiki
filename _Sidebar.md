@@ -8,6 +8,7 @@
       * [Useful links about branch](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy#useful-links-about-branch)
     * [Сommit styling](https://github.com/Team-Alexander/.github/wiki/Branching-Strategy#commit-styling)
       * [Examples](https://github.com/Team-Alexander/.github/wiki/Branching-Strategy#examples)
+    * [Branch names](https://github.com/Team-Alexander/.github/wiki/Branching-Strategy#branch-names)
 * [BackEnd part](https://github.com/Team-Alexander/helloworld/wiki/BackEnd)
     * [Useful materials and links](https://github.com/Team-Alexander/helloworld/wiki/BackEnd#useful-materials-and-links)
     * [Tools And Technologies](https://github.com/Team-Alexander/helloworld/wiki/BackEnd#tools-and-technologies)
