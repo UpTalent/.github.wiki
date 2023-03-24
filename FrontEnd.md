@@ -26,7 +26,8 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
   "spaceBeforeBlockStatements": true,
   "spaceBeforeControlStatements": true,
   "spaceInfixOps": true,
-  "bracketSpacing": true
+  "bracketSpacing": true,
+  "jsxSingleQuote": true
 }
 ```
 #### 4. Syntax
