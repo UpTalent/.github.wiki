@@ -14,3 +14,4 @@ Overall, this app would provide a unique combination of professional networking 
 * [Miro](https://miro.com/app/board/uXjVPkeHtEM=/)
 * [Jira](https://uptalent.atlassian.net/jira/software/projects/U0/boards/3)
 * [StopLight](https://asya.stoplight.io/docs/uptalent/branches/main/aqt2u5p0t29ln-up-talent-api)
+* [Swagger (more actual)](http://18.194.159.42:8083/swagger-ui/index.html#/Talent/getAllTalents)
