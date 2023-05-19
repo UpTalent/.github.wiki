@@ -21,20 +21,20 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
 #### 3. We use Prettier to automatically format the code
 ```
 {
-  "singleQuote": true,
-  "semi": true,
-  "tabWidth": 2,
-  "useTabs": true,
-  "trailingComma": "all",
-  "jsxBracketSameLine": false,
-  "arrowParens": "avoid",
-  "jsxSelfClosing": true,
-  "spaceBeforeFunctionParen": false,
-  "spaceBeforeBlockStatements": true,
-  "spaceBeforeControlStatements": true,
-  "spaceInfixOps": true,
-  "bracketSpacing": true,
-  "jsxSingleQuote": true
+    "singleQuote": true,
+    "semi": true,
+    "tabWidth": 2,
+    "useTabs": true,
+    "trailingComma": "all",
+    "jsxBracketSameLine": false,
+    "arrowParens": "avoid",
+    "jsxSelfClosing": true,
+    "spaceBeforeFunctionParen": false,
+    "spaceBeforeBlockStatements": true,
+    "spaceBeforeControlStatements": true,
+    "spaceInfixOps": true,
+    "bracketSpacing": true,
+    "jsxSingleQuote": true
 }
 ```
 #### 4. Syntax
