@@ -3,8 +3,15 @@
 - [react (^18.2.0)](https://uk.reactjs.org/docs/getting-started.html),
 - [react-router-dom (^6.8.2)](https://reactrouter.com/en/main),
 - [MUI (5.11.11)](https://mui.com/material-ui/getting-started/overview/)
-
-
+- [React-redux (^8.0.5)](https://redux.js.org/)
+- [Moment (^2.29.4)](https://momentjs.com/)
+- [Formik (^2.2.9)](https://formik.org/docs/api/formik)
+- [React Markdown (^8.0.7)](https://www.npmjs.com/package/react-markdown)
+- [React Fitty (^1.0.1)](https://www.npmjs.com/package/react-fitty)
+- [react-canvas-confetti (^1.4.0)](https://www.npmjs.com/package/react-canvas-confetti)
+- [swiper (^9.1.1)](https://swiperjs.com/)
+- [yup (^1.0.2)](https://www.npmjs.com/package/yup)
+				
 # Code styling
 #### 1. Using arrow functions for functional components;
 #### 2. Props destructurization: 
