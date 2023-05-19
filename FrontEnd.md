@@ -55,7 +55,8 @@ const Component = ({prop1, props2, prop3, ...props}) => {...};
 # Related links:
 * [Design](https://www.figma.com/file/XOIDAKeJY6P6Rr4JUTPr2D/UpTalent?node-id=0%3A1&t=Nt2XW9iIFyH9UCaN-0)
 * [Miro board](https://miro.com/app/board/uXjVPkeHtEM=/)
-* [API](https://asya.stoplight.io/docs/uptalent/branches/main/aqt2u5p0t29ln-up-talent-api)
+* [API](http://18.194.159.42:8083/swagger-ui/index.html#/Talent/getAllTalents)
+
 
 # Project structure
  - Every components has it's own folder with files `ComponentName.jsx`, `ComponentName.module.css`, `index.js` (with export)
